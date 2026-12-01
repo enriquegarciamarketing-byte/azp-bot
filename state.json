@@ -1,7 +1,7 @@
 {
  "last": {
   "2c0fd9bcc4a5": 162,
-  "471cf1bf48e6": 6732
+  "471cf1bf48e6": 6735
  },
  "posts": [
   {
@@ -73,11 +73,22 @@
    "card": 201,
    "ref": "ae2283d6d6a5",
    "t": 1796052623
+  },
+  {
+   "s": "471cf1bf48e6",
+   "ids": [
+    6733,
+    6734,
+    6735
+   ],
+   "cap": "🏠 <b>Baza · 4 habitaciones rentando un 18,7%</b>\n\nVivienda de 100 m² (2ª planta sin ascensor) en Puente los Geas, adaptable para alquiler por habitaciones o tradicional.\n\n💰 <b>Precio 56.500 €</b>\n\n📊 <b>Los números</b>\n🛏 Alquiler habitaciones: 880 €/mes (18,7% bruto)\n🔑 Alquiler tradicional: 550 €/mes (11,7% bruto)\n🔨 Adecuación: 8.850 € (habitaciones) / 6.550 € (tradicional)\n🧾 IBI: 230 €/año\n🏦 Bróker hipotecario disponible (hasta 100%)\n\n👉 <b>En cristiano</b>: por cada 100.000 € invertidos generarías unos 18.700 € brutos al año.\n\n✅ Servicio llave en mano, firma a distancia y gestión integral del alquiler.\n\n🤝 Honorarios de la inmobiliaria 4.000 € + IVA. Reserva previa con contrato y plazo de compraventa de 2 a 3 meses.\n\n📲 WhatsApp +34672581622 indicando <b>Propex 570</b>",
+   "card": 209,
+   "ref": "7e30ba2770dd",
+   "t": 1796135582
   }
  ],
  "fails": {
-  "471cf1bf48e6:6712": 3,
-  "471cf1bf48e6:6733": 1
+  "471cf1bf48e6:6712": 3
  },
  "gemini": "gemini-3.6-flash",
  "preview": 9188393228,

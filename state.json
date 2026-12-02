@@ -1,7 +1,7 @@
 {
  "last": {
   "2c0fd9bcc4a5": 162,
-  "471cf1bf48e6": 6737
+  "471cf1bf48e6": 6739
  },
  "posts": [
   {
@@ -85,13 +85,24 @@
    "card": 209,
    "ref": "7e30ba2770dd",
    "t": 1796135582
+  },
+  {
+   "s": "471cf1bf48e6",
+   "ids": [
+    6738,
+    6739
+   ],
+   "cap": "🏠 <b>Albacete · Bajo de 2 habs ya alquilado junto al hospital</b>\n\nInmueble ya alquilado generando ingresos desde el primer momento. Se encuentra junto al nuevo Hospital Universitario, una ubicación con alta demanda.\n\n💰 <b>Precio 76.500 €</b>\n\n📊 <b>Los números</b>\n🔑 Alquiler tradicional: 650 €/mes\n📈 Rentabilidad bruta: 10,2%\n🧾 Gastos fijos: IBI 60 €/año\n\n👉 <b>En cristiano:</b> por cada 100.000 € invertidos recibes unos 10.200 € brutos al año.\n\n✅ Firma 100% a distancia, posibilidad de gestión integral y servicio de bróker hipotecario (hasta el 100%).\n🤝 Honorarios de la inmobiliaria: 4.000 € + IVA. Plazo de reserva a compraventa de 2 a 3 meses.\n\n📲 WhatsApp +34672581622 indicando <b>Propex 572</b>",
+   "card": 220,
+   "ref": "2601d19a085c",
+   "t": 1796210962
   }
  ],
  "fails": {
   "471cf1bf48e6:6712": 3,
   "471cf1bf48e6:6736": 3
  },
- "gemini": "gemini-3.6-flash",
+ "gemini": "gemini-3.5-flash",
  "preview": 9188393228,
  "dest": -1003855653217
 }

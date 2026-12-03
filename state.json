@@ -1,6 +1,6 @@
 {
  "last": {
-  "2c0fd9bcc4a5": 163,
+  "2c0fd9bcc4a5": 171,
   "471cf1bf48e6": 6751
  },
  "posts": [
@@ -115,6 +115,23 @@
    "card": 230,
    "ref": "a45c889472e3",
    "t": 1796231437
+  },
+  {
+   "s": "2c0fd9bcc4a5",
+   "ids": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171
+   ],
+   "cap": "🏠 <b>Almería · Piso alquilado en el centro</b>\n\nPiso de 82 m² y 2 habitaciones en el centro, ya alquilado y listo para generar ingresos desde el primer día. Precio por m² por debajo del mercado en la zona.\n\n💰 <b>Precio: 87.500 €</b>\n\n📊 <b>Los números</b>\n🔑 Alquiler: 560 €/mes\n📈 Rentabilidad bruta: 7,7%\n🔨 Reforma: 0 €\n🧾 Gastos: IBI 298 €/año | Comunidad 30 €/mes\n🏦 Hipoteca orientativa: ~276 €/mes (al 80%)\n\n👉 <b>En cristiano</b>: por cada 100.000 € invertidos obtienes 7.700 € brutos al año sin necesidad de hacer obras.\n\n🤝 Honorarios de la inmobiliaria: 3.800 € + IVA.\n\n📩 Escribe a activos@pisalia.es con el asunto <b>PISALIA 58</b>",
+   "card": 240,
+   "ref": "b08f60313b72",
+   "t": 1796318567
   }
  ],
  "fails": {

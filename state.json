@@ -1,7 +1,7 @@
 {
  "last": {
   "2c0fd9bcc4a5": 173,
-  "471cf1bf48e6": 6755
+  "471cf1bf48e6": 6757
  },
  "posts": [
   {
@@ -154,6 +154,17 @@
    "card": 264,
    "ref": "35b0d87367a4",
    "t": 1796913976
+  },
+  {
+   "s": "471cf1bf48e6",
+   "ids": [
+    6756,
+    6757
+   ],
+   "cap": "🏠 <b>Elche · 4 habitaciones con 19,8% bruto</b>\n\nCuarta planta sin ascensor de 95 m² en Avenida Diagonal, ideal para alquiler por habitaciones.\n\n💰 <b>Precio 75.900 €</b>\n\n📊 <b>Los números</b>\n🛏 Alquiler habitaciones: 1.250 €/mes (19,8% bruto)\n🔑 Alquiler tradicional: 700 €/mes (11,1% bruto)\n🔨 Adecuación: 7.625 € (habitaciones) / 7.000 € (tradicional)\n🧾 Gastos fijos: IBI 200 €/año | Comunidad 15 €/mes\n\n👉 <b>En cristiano</b>: Por cada 100.000 € invertidos generas cerca de 19.800 € brutos al año.\n\n✅ Servicio llave en mano, firma a distancia, gestión integral y opción de financiación hasta el 100%.\n\n🤝 Honorarios de la inmobiliaria: 4.000 € + IVA. Plazo de escritura entre 2 y 3 meses.\n\n📲 WhatsApp +34672581622 indicando <b>Propex 577</b>",
+   "card": 274,
+   "ref": "aa623ca1f49d",
+   "t": 1796920158
   }
  ],
  "fails": {
@@ -161,7 +172,7 @@
   "471cf1bf48e6:6736": 3,
   "471cf1bf48e6:6750": 3
  },
- "gemini": "gemini-3.6-flash",
+ "gemini": "gemini-3.5-flash",
  "preview": 9188393228,
  "dest": -1003855653217
 }

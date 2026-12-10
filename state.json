@@ -1,7 +1,7 @@
 {
  "last": {
   "2c0fd9bcc4a5": 173,
-  "471cf1bf48e6": 6757
+  "471cf1bf48e6": 6759
  },
  "posts": [
   {
@@ -165,6 +165,17 @@
    "card": 274,
    "ref": "aa623ca1f49d",
    "t": 1796920158
+  },
+  {
+   "s": "471cf1bf48e6",
+   "ids": [
+    6758,
+    6759
+   ],
+   "cap": "🏠 <b>Ponferrada · 3 habs reformado ya alquilado</b>\n\nVivienda totalmente renovada en zona con alta demanda, alquilada desde el primer día y sin requerir adecuación.\n\n💰 <b>Precio 79.900 €</b>\n\n📊 <b>Los números</b>\n🔑 Alquiler tradicional: 650 €/mes\n🔨 Reforma: 0 €\n🧾 Gastos: IBI 90 €/año | Comunidad 10 €/mes\n📈 Rentabilidad bruta: 9,8%\n\n👉 <b>En cristiano</b>: por cada 100.000 € invertidos obtienes 9.800 € brutos al año.\n\n✅ Firma a distancia, opción de gestión integral y financiación de hasta el 100%.\n\n🤝 Honorarios de la inmobiliaria 4.000 € + IVA. Plazo de escritura de 2 a 3 meses.\n\n📲 WhatsApp +34672581622 indicando <b>Propex 578</b>",
+   "card": 284,
+   "ref": "eac4afcdd227",
+   "t": 1796924359
   }
  ],
  "fails": {
@@ -172,7 +183,7 @@
   "471cf1bf48e6:6736": 3,
   "471cf1bf48e6:6750": 3
  },
- "gemini": "gemini-3.5-flash",
+ "gemini": "gemini-3.6-flash",
  "preview": 9188393228,
  "dest": -1003855653217
 }

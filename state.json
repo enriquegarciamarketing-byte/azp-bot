@@ -1,6 +1,6 @@
 {
  "last": {
-  "2c0fd9bcc4a5": 174,
+  "2c0fd9bcc4a5": 184,
   "471cf1bf48e6": 6761
  },
  "posts": [
@@ -187,6 +187,24 @@
    "card": 286,
    "ref": "11b031eeb6d5",
    "t": 1796990948
+  },
+  {
+   "s": "2c0fd9bcc4a5",
+   "ids": [
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184
+   ],
+   "cap": "🏠 <b>La Rioja · 3 habitaciones con un 16,3%</b>\n\nPiso amueblado de 63 m² en Calle Linares Rivas, listo para rentabilizar desde el primer día sin inversión en reforma.\n\n💰 <b>Precio: 73.500 €</b>\n\n📊 <b>Los números</b>\n🛏 Alquiler habitaciones: hasta 1.000 €/mes (16,3% bruto)\n🔑 Alquiler tradicional: hasta 650 €/mes (10,6% bruto)\n🔨 Reforma: 0 €\n🧾 IBI: 211 €/año | Comunidad: 20 €/mes\n🏦 Hipoteca: 232 €/mes (entrada de 14.700 €)\n\n👉 <b>En cristiano</b>: por cada 100.000 € generaría 16.300 € brutos al año por habitaciones.\n\n🤝 Honorarios de la inmobiliaria: 3.800 € + IVA.\n\n📩 Escribe a activos@pisalia.es con el asunto <b>PISALIA 59</b>",
+   "card": 296,
+   "ref": "4815ae551d0b",
+   "t": 1797002979
   }
  ],
  "fails": {

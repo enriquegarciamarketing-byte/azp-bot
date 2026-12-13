@@ -1,7 +1,7 @@
 {
  "last": {
   "2c0fd9bcc4a5": 184,
-  "471cf1bf48e6": 6761
+  "471cf1bf48e6": 6763
  },
  "posts": [
   {
@@ -205,6 +205,17 @@
    "card": 296,
    "ref": "4815ae551d0b",
    "t": 1797002979
+  },
+  {
+   "s": "471cf1bf48e6",
+   "ids": [
+    6762,
+    6763
+   ],
+   "cap": "🏠 <b>Ferrol · Piso de 4 habitaciones para rentabilizar</b>\n\nVivienda de 77 m² en el Barrio de la Maza, tercera planta sin ascensor. La llegada de una gran fábrica de automoción a la zona impulsará con fuerza la demanda de alquiler.\n\n💰 <b>Precio: 89.900 €</b>\n\n📊 <b>Los números</b>\n🛏 Alquiler por habitaciones: 1.280 €/mes (17,1% bruto)\n🔑 Alquiler tradicional: 800 €/mes (10,7% bruto)\n🔨 Adecuación: 5.520 € (habitaciones) o 4.140 € (tradicional)\n🧾 Gastos fijos: IBI 132 €/año y comunidad 30 €/mes\n\n👉 <b>En cristiano:</b> ingresas hasta 1.280 € al mes con una inversión de compra por debajo de 90.000 €.\n\n✅ Gestión llave en mano, firma a distancia y opción de financiación de hasta el 100%.\n🤝 Honorarios de la inmobiliaria: 4.000 € + IVA. Plazo de 2 a 3 meses hasta compraventa.\n\n📲 WhatsApp +34672581622 indicando <b>Propex 580</b>",
+   "card": 305,
+   "ref": "40d43c89d4c7",
+   "t": 1797175102
   }
  ],
  "fails": {
@@ -212,7 +223,7 @@
   "471cf1bf48e6:6736": 3,
   "471cf1bf48e6:6750": 3
  },
- "gemini": "gemini-3.6-flash",
+ "gemini": "gemini-3.8-flash",
  "preview": 9188393228,
  "dest": -1003855653217
 }

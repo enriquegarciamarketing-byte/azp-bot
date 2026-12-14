@@ -1,7 +1,7 @@
 {
  "last": {
   "2c0fd9bcc4a5": 184,
-  "471cf1bf48e6": 6777
+  "471cf1bf48e6": 6779
  },
  "posts": [
   {
@@ -239,6 +239,17 @@
    "card": 308,
    "ref": "e01855ec4b3b",
    "t": 1797252538
+  },
+  {
+   "s": "471cf1bf48e6",
+   "ids": [
+    6778,
+    6779
+   ],
+   "cap": "🏠 <b>Torredonjimeno · Piso de 2 habs por 39.900 €</b>\n\nTercera planta en Avenida Andalucía con instalación de ascensor ya aprobada (unos 8.000 € pendientes a pagar en cuotas mensuales prorrateadas).\n\n💰 <b>Precio: 39.900 €</b>\n\n📊 <b>Los números</b>\n🔑 Alquiler tradicional: 550 €/mes\n🔨 Adecuación y muebles: 5.900 €\n🧾 IBI: 180 €/año | Comunidad: 30 €/mes\n📈 Rentabilidad bruta: 16,5%\n\n👉 <b>En cristiano</b> cada 100.000 € invertidos a este ritmo te generarían 16.500 € brutos al año.\n\n✅ Llave en mano, firma 100% a distancia, bróker con opción de financiación hasta el 100% y gestión de alquiler.\n\n🤝 Honorarios de la inmobiliaria: 4.000 € + IVA. Plazo de 2 a 3 meses para escriturar.\n\n📲 WhatsApp +34672581622 indicando <b>Propex 582</b>",
+   "card": 322,
+   "ref": "978c7ccbe10c",
+   "t": 1797268805
   }
  ],
  "fails": {
@@ -246,7 +257,7 @@
   "471cf1bf48e6:6736": 3,
   "471cf1bf48e6:6750": 3
  },
- "gemini": "gemini-3.8-flash",
+ "gemini": "gemini-3.7-flash",
  "preview": 9188393228,
  "dest": -1003855653217
 }

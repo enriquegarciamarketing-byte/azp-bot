@@ -1,7 +1,7 @@
 {
  "last": {
   "2c0fd9bcc4a5": 184,
-  "471cf1bf48e6": 6779
+  "471cf1bf48e6": 6783
  },
  "posts": [
   {
@@ -250,6 +250,17 @@
    "card": 322,
    "ref": "978c7ccbe10c",
    "t": 1797268805
+  },
+  {
+   "s": "471cf1bf48e6",
+   "ids": [
+    6782,
+    6783
+   ],
+   "cap": "🏠 <b>Baza · 4 habitaciones ampliables a 5</b>\n\nPiso de 100 m² en segunda planta sin ascensor. Salón independiente utilizable como 5ª habitación para maximizar ingresos.\n\n💰 <b>Precio: 56.500 €</b>\n\n📊 <b>Los números</b>\n🛏 Alquiler por habitaciones: 1.000 €/mes (21,2% bruto)\n🔑 Alquiler tradicional: 550 €/mes (11,7% bruto)\n🔨 Adecuación: 7.900 € (habitaciones) / 5.400 € (tradicional)\n🧾 IBI: 230 €/año\n\n👉 <b>En cristiano</b>: por cada 10.000 € invertidos obtienes 2.120 € brutos al año en alquiler por habitaciones.\n\n✅ Firma 100% a distancia, posibilidad de gestión integral y bróker hipotecario hasta el 100%.\n\n🤝 Honorarios de la inmobiliaria: 4.000 € + IVA. Plazo para compraventa de 2 a 3 meses.\n\n📲 WhatsApp +34672581622 indicando <b>Propex 583</b>",
+   "card": 332,
+   "ref": "544bf12b7431",
+   "t": 1797342872
   }
  ],
  "fails": {
@@ -257,7 +268,7 @@
   "471cf1bf48e6:6736": 3,
   "471cf1bf48e6:6750": 3
  },
- "gemini": "gemini-3.7-flash",
+ "gemini": "gemini-3.6-flash",
  "preview": 9188393228,
  "dest": -1003855653217
 }
